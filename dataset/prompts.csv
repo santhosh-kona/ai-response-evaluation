@@ -49,3 +49,23 @@ P047,Coding and Technology,Medium,Write Python code to reverse a string without 
 P048,Coding and Technology,Hard,Explain overfitting in machine learning and describe two prevention methods.
 P049,Coding and Technology,Hard,Write a Python function that returns the second-largest distinct number in a list and handles invalid inputs.
 P050,Coding and Technology,Hard,Explain the difference between supervised and unsupervised learning with examples.
+"P021","A","ChatGPT","GPT-6.2","15 percent of 240 = (15/100) × 240 = 36.","2026-12-04"
+"P021","B","Gemini","Unknown","To calculate 15 percent of 240, multiply 240 by 0.15 (or 15/100): (15 / 100) * 240 = 0.15 * 240 = 36. The answer is 36.","2026-12-04"
+"P022","A","ChatGPT","GPT-6.2","3x + 7 = 22. Subtracting 7 from both sides gives 3x = 15. Dividing both sides by 3 gives x = 5.","2026-12-04"
+"P022","B","Gemini","Unknown","To solve 3x + 7 = 22: First, subtract 7 from both sides to get 3x = 22 - 7, which simplifies to 3x = 15. Next, divide both sides by 3 to get x = 15 / 3 = 5. The answer is x = 5.","2026-12-04"
+"P023","A","ChatGPT","GPT-6.2","Area = πr² = (22/7) × 7² = (22/7) × 49 = 154 cm².","2026-12-04"
+"P023","B","Gemini","Unknown","The formula for the area of a circle is A = pi * r^2. Substituting r = 7 cm and pi = 22/7: A = (22/7) * 7^2 = (22/7) * 49 = 22 * 7 = 154 square cm. The answer is 154 sq cm.","2026-12-04"
+"P024","A","ChatGPT","GPT-6.2","Discount = 1200 × (20/100) = 240 rupees. Final price = 1200 - 240 = 960 rupees.","2026-12-04"
+"P024","B","Gemini","Unknown","First, calculate the 20 percent discount on 1200 rupees: (20 / 100) * 1200 = 0.20 * 1200 = 240 rupees. Subtract the discount from the original price: 1200 - 240 = 960 rupees. The final price is ₹960.","2026-12-04"
+"P025","A","ChatGPT","GPT-6.2","Average = (12 + 18 + 24 + 30 + 36)/5 = 120/5 = 24.","2026-12-04"
+"P025","B","Gemini","Unknown","To find the average, sum the five numbers and divide by 5: Sum = 12 + 18 + 24 + 30 + 36 = 120. Average = 120 / 5 = 24. The answer is 24.","2026-12-04"
+"P026","A","ChatGPT","GPT-6.2","Average speed = Total distance / Total time = 180/2.5 = 72 km/h.","2026-12-04"
+"P026","B","Gemini","Unknown","Average speed is total distance divided by total time: Speed = 180 km / 2.5 hours = 72 km/h. The average speed is 72 km/h.","2026-12-04"
+"P027","A","ChatGPT","GPT-6.2","Using annual compounding, compound interest = P(1 + r)^t - P = 10000(1 + 0.10)^2 - 10000 = 12100 - 10000 = 2100 rupees.","2026-12-04"
+"P027","B","Gemini","Unknown","Using the compound interest formula A = P(1 + r)^t, where P = 10000, r = 0.10, and t = 2: A = 10000 * (1 + 0.10)^2 = 10000 * 1.21 = 12100 rupees. Subtract the principal to find the compound interest: CI = 12100 - 10000 = 2100 rupees. The compound interest is ₹2,100.","2026-12-04"
+"P028","A","ChatGPT","GPT-6.2","x² - 5x + 6 = 0. Factoring gives (x - 2)(x - 3) = 0. Therefore, x = 2 or x = 3.","2026-12-04"
+"P028","B","Gemini","Unknown","To solve x^2 - 5x + 6 = 0, factor the quadratic expression into two binomials that multiply to 6 and add to -5: (x - 2)(x - 3) = 0. Setting each factor to zero gives x - 2 = 0 or x - 3 = 0, so x = 2 or x = 3. The solutions are x = 2 and x = 3.","2026-12-04"
+"P029","A","ChatGPT","GPT-6.2","Two fair six-sided dice have 36 equally likely ordered outcomes. Six outcomes produce a total of seven: (1,6), (2,5), (3,4), (4,3), (5,2), and (6,1). Therefore, the probability is 6/36 = 1/6, or approximately 16.67 percent.","2026-12-04"
+"P029","B","Gemini","Unknown","When rolling two fair six-sided dice, there are 6 * 6 = 36 total equally likely outcomes. The combinations that sum to 7 are (1,6), (2,5), (3,4), (4,3), (5,2), and (6,1), which is 6 favorable outcomes. Probability = 6 / 36 = 1/6 (or approximately 0.1667). The answer is 1/6.","2026-12-04"
+"P030","A","ChatGPT","GPT-6.2","Using the power rule, the derivative of 3x³ + 2x² - 5x is 9x² + 4x - 5.","2026-12-04"
+"P030","B","Gemini","Unknown","Applying the power rule d/dx(x^n) = n * x^(n-1) term by term to f(x) = 3x^3 + 2x^2 - 5x: d/dx(3x^3) = 9x^2, d/dx(2x^2) = 4x, and d/dx(-5x) = -5. Combining these gives 9x^2 + 4x - 5. The derivative is 9x^2 + 4x - 5.","2026-12-04"
