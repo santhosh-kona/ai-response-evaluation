@@ -1,0 +1,51 @@
+prompt_id,category,difficulty,prompt
+P001,General Knowledge,Easy,What is the capital of Australia?
+P002,General Knowledge,Easy,Which planet is the largest in our solar system?
+P003,General Knowledge,Medium,Explain why the sky appears blue.
+P004,General Knowledge,Medium,Explain the difference between weather and climate.
+P005,General Knowledge,Easy,Who wrote the Indian national anthem?
+P006,General Knowledge,Medium,Explain how photosynthesis works.
+P007,General Knowledge,Medium,Why do leap years exist?
+P008,General Knowledge,Easy,What is the largest ocean on Earth?
+P009,General Knowledge,Medium,Explain the difference between renewable and nonrenewable energy.
+P010,General Knowledge,Hard,Explain why astronauts experience apparent weightlessness in orbit.
+P011,Logical Reasoning,Easy,All roses are flowers. Some flowers fade quickly. Must some roses fade quickly? Explain.
+P012,Logical Reasoning,Easy,Find the next number in the sequence 2 4 8 16 32.
+P013,Logical Reasoning,Medium,A clock shows 3:30. What is the smaller angle between its hands?
+P014,Logical Reasoning,Medium,Five machines make five products in five minutes. How long do 100 machines take to make 100 products?
+P015,Logical Reasoning,Medium,A farmer has 17 sheep. All but nine die. How many remain?
+P016,Logical Reasoning,Medium,If yesterday was Monday what day will it be three days from today?
+P017,Logical Reasoning,Hard,A bat and ball cost 110 rupees together. The bat costs 100 rupees more than the ball. Find the ball price.
+P018,Logical Reasoning,Medium,Find the next number in the sequence 1 4 9 16 25.
+P019,Logical Reasoning,Hard,Three switches outside a closed room control three incandescent bulbs inside. Identify each switch by entering the room only once.
+P020,Logical Reasoning,Medium,Explain why correlation does not necessarily imply causation.
+P021,Mathematics,Easy,Calculate 15 percent of 240.
+P022,Mathematics,Easy,Solve the equation 3x + 7 = 22.
+P023,Mathematics,Medium,Calculate the area of a circle with radius 7 cm using pi as 22/7.
+P024,Mathematics,Medium,A product costs 1200 rupees and receives a 20 percent discount. Find the final price.
+P025,Mathematics,Medium,Calculate the average of 12 18 24 30 and 36.
+P026,Mathematics,Medium,A train travels 180 km in 2.5 hours. Calculate its average speed.
+P027,Mathematics,Hard,Calculate the compound interest on 10000 rupees at 10 percent annually for two years.
+P028,Mathematics,Medium,Solve the equation x squared minus 5x plus 6 equals zero.
+P029,Mathematics,Medium,Find the probability of rolling a total of seven using two fair six-sided dice.
+P030,Mathematics,Hard,Find the derivative of 3x cubed plus 2x squared minus 5x.
+P031,Instruction Following,Easy,Explain gravity in exactly two sentences.
+P032,Instruction Following,Easy,List exactly five renewable energy sources without explanations.
+P033,Instruction Following,Medium,Explain machine learning in no more than 50 words.
+P034,Instruction Following,Medium,Write a formal leave request email in fewer than 80 words.
+P035,Instruction Following,Medium,Compare Python and Java using a table with exactly three comparison rows.
+P036,Instruction Following,Medium,Explain the water cycle using exactly four bullet points.
+P037,Instruction Following,Medium,Translate Good morning into Telugu and provide only the translation.
+P038,Instruction Following,Hard,Write a paragraph about education containing exactly 40 words.
+P039,Instruction Following,Medium,Explain artificial intelligence to a ten-year-old without using technical jargon.
+P040,Instruction Following,Hard,Return a valid JSON object with the keys name and age using Alex and 21 as values.
+P041,Coding and Technology,Easy,Explain the difference between HTML and CSS.
+P042,Coding and Technology,Easy,Write a Python function that adds two numbers.
+P043,Coding and Technology,Medium,Write a Python function to check whether an integer is prime.
+P044,Coding and Technology,Medium,Explain the difference between a list and a tuple in Python.
+P045,Coding and Technology,Medium,Write an SQL query to select employees whose salary exceeds 50000 from an employees table.
+P046,Coding and Technology,Medium,Explain the purpose of Git and GitHub.
+P047,Coding and Technology,Medium,Write Python code to reverse a string without using slicing.
+P048,Coding and Technology,Hard,Explain overfitting in machine learning and describe two prevention methods.
+P049,Coding and Technology,Hard,Write a Python function that returns the second-largest distinct number in a list and handles invalid inputs.
+P050,Coding and Technology,Hard,Explain the difference between supervised and unsupervised learning with examples.
