@@ -119,3 +119,174 @@ Sincerely, [Your Name]","2026-12-04"
 "P039","B","Gemini","Unknown","Artificial intelligence is like teaching a computer how to think and learn from examples, much like how you learn to ride a bike or recognize different animals. Instead of just following strict rules, the computer practices on lots of pictures, games, or words until it gets smart enough to help us answer questions, recommend fun videos, or spot patterns on its own.","2026-12-04"
 "P040","A","ChatGPT","GPT-6.2","{""name"":""Alex"",""age"":21}","2026-12-04"
 "P040","B","Gemini","Unknown","{ ""name"": ""Alex"", ""age"": 21 }","2026-12-04"
+"P041","A","ChatGPT","GPT-6.2","HTML (HyperText Markup Language) defines the structure and content of a webpage, including headings, paragraphs, images, and links. CSS (Cascading Style Sheets) controls the appearance and layout of that content, including colors, fonts, spacing, and positioning. HTML provides the structure, while CSS provides the styling.","2026-12-04"
+"P041","B","Gemini","Unknown","HTML (HyperText Markup Language) and CSS (Cascading Style Sheets) are the core technologies used to build web pages, each serving a distinct role:
+
+- **HTML (Structure and Content):** HTML defines the semantic structure and raw content of a web page. It uses tags (such as `<h1>`, `<p>`, `<img>`, and `<a>`) to organize headings, paragraphs, links, lists, and media. Without CSS, an HTML page renders with basic, default browser styling.
+- **CSS (Presentation and Layout):** CSS controls the visual appearance and layout of the HTML elements. It defines colors, fonts, spacing, alignment, responsive grid layouts, and animations. CSS selects HTML elements and applies styling rules to them.
+
+In short, HTML acts as the skeleton and content of a website, while CSS acts as the skin, clothing, and visual design.","2026-12-04"
+"P042","A","ChatGPT","GPT-6.2","def add_numbers(a, b):
+    return a + b","2026-12-04"
+"P042","B","Gemini","Unknown","def add_numbers(a: int | float, b: int | float) -> int | float: return a + b
+
+# Example usage:
+
+result = add_numbers(5, 3) print(result) # Output: 8","2026-12-04"
+"P043","A","ChatGPT","GPT-6.2","from math import isqrt
+
+def is_prime(n):
+    if n < 2:
+        return False
+    for i in range(2, isqrt(n) + 1):
+        if n % i == 0:
+            return False
+    return True","2026-12-04"
+"P043","B","Gemini","Unknown","```python
+import math
+
+def is_prime(n: int) -> bool:
+    if not isinstance(n, int) or isinstance(n, bool) or n <= 1:
+        return False
+    if n <= 3:
+        return True
+    if n % 2 == 0 or n % 3 == 0:
+        return False
+
+    limit = math.isqrt(n)
+    for i in range(5, limit + 1, 6):
+        if n % i == 0 or n % (i + 2) == 0:
+            return False
+
+    return True
+
+# Example usage:
+print(is_prime(29))  # Output: True
+print(is_prime(15))  # Output: False
+```","2026-12-04"
+"P044","A","ChatGPT","GPT-6.2","A list is a mutable collection, meaning its elements can be added, removed, or modified after creation. A tuple is an immutable collection, meaning its elements cannot be replaced, added, or removed after creation. Lists are typically defined using square brackets, such as [1, 2, 3], while tuples are typically defined using parentheses, such as (1, 2, 3). Both support indexing, ordering, and duplicate elements.","2026-12-04"
+"P044","B","Gemini","Unknown","In Python, lists and tuples are both ordered collections capable of storing heterogeneous data types, but they differ in mutability, syntax, and performance:
+
+1. **Mutability:**
+   - **List (`list`):** Mutable. You can add, remove, or modify elements after creation using methods like `.append()`, `.remove()`, or index assignment.
+   - **Tuple (`tuple`):** Immutable. Once created, elements cannot be changed, added, or removed.
+
+2. **Syntax:**
+   - **List:** Defined using square brackets `[]`, e.g., `my_list = [1, 2, 3]`.
+   - **Tuple:** Defined using parentheses `()`, e.g., `my_tuple = (1, 2, 3)`.
+
+3. **Performance and Memory:**
+   - **List:** Consumes slightly more memory because Python over-allocates space to accommodate future dynamic resizing.
+   - **Tuple:** Uses less memory and is marginally faster to iterate over due to its fixed size.
+
+4. **Use Cases and Hashability:**
+   - **List:** Used for homogeneous collections of items that are expected to change over time. Lists are unhashable and cannot be used as dictionary keys.
+   - **Tuple:** Used for fixed records or heterogeneous data structures (like coordinates `(x, y)`). Because they are immutable, tuples containing only hashable elements can be used as dictionary keys or set elements.","2026-12-04"
+"P045","A","ChatGPT","GPT-6.2","SELECT *
+FROM employees
+WHERE salary > 50000;","2026-12-04"
+"P045","B","Gemini","Unknown","```sql
+SELECT *
+FROM employees
+WHERE salary > 50000;
+```","2026-12-04"
+"P046","A","ChatGPT","GPT-6.2","Git is a distributed version control system that tracks changes to files, maintains revision history, and allows developers to manage branches and collaborate on projects. GitHub is an online platform that hosts Git repositories and provides additional collaboration features such as pull requests, issue tracking, and code reviews. Git can operate locally without GitHub.","2026-12-04"
+"P046","B","Gemini","Unknown","Git and GitHub serve complementary roles in modern software development:
+
+- **Git (Version Control System):** Git is a distributed version control tool installed locally on a developer's machine. Its purpose is to track changes in source code over time, maintain a complete history of edits, allow developers to revert to previous states, and create isolated branches to work on new features or bug fixes without disrupting the main codebase.
+- **GitHub (Cloud Hosting and Collaboration Platform):** GitHub is a web-based hosting service for Git repositories. Its purpose is to store code centrally in the cloud so teams can back up their work and collaborate. It adds collaborative workflows on top of Git, including Pull Requests (for code review and merging), Issue tracking, project boards, and CI/CD automation (GitHub Actions).
+
+In short, Git is the underlying tool that tracks code history locally, while GitHub is the online platform where developers share, review, and manage Git repositories together.","2026-12-04"
+"P047","A","ChatGPT","GPT-6.2","def reverse_string(text):
+    return ''.join(reversed(text))
+
+print(reverse_string('Hello'))","2026-12-04"
+"P047","B","Gemini","Unknown","```python
+def reverse_string(text: str) -> str:
+    reversed_chars = []
+    for i in range(len(text) - 1, -1, -1):
+        reversed_chars.append(text[i])
+    return """".join(reversed_chars)
+
+# Example usage:
+print(reverse_string(""hello""))  # Output: ""olleh""
+```","2026-12-04"
+"P048","A","ChatGPT","GPT-6.2","Overfitting occurs when a machine learning model learns the training data too closely, including noise and irrelevant patterns. Consequently, it performs well on training data but poorly on unseen data.
+
+Two prevention methods:
+1. Regularization: Penalize excessive model complexity to encourage simpler models that generalize better.
+2. Early stopping: Monitor performance on validation data and stop training when validation performance stops improving, preventing the model from excessively fitting the training data.","2026-12-04"
+"P048","B","Gemini","Unknown","**Overfitting** occurs in machine learning when a model learns the training data too well, capturing random noise, outliers, and specific quirks rather than the underlying general patterns. As a result, the model achieves very high accuracy on the training dataset but performs poorly on new, unseen test data.
+
+**Two common methods to prevent overfitting:**
+
+1. **Regularization (L1 / L2):** Regularization adds a penalty term to the model's loss function based on the magnitude of its weights (coefficients). By penalizing overly large weights, it discourages the model from relying too heavily on any single feature and forces it to learn simpler, smoother decision boundaries.
+2. **Cross-Validation and Early Stopping (or Dropout in Neural Networks):**
+   - **Early Stopping:** During iterative training, the model's performance is monitored on a separate validation set after each epoch. Training is halted as soon as validation error stops improving and begins to rise, preventing the model from memorizing training noise.
+   - **Dropout (for Neural Networks):** Randomly deactivates a fraction of neurons during each training step, forcing the network to learn redundant representations rather than co-adapting to specific features.","2026-12-04"
+"P049","A","ChatGPT","GPT-6.2","from math import isfinite
+
+def second_largest(numbers):
+    if not isinstance(numbers, list):
+        raise TypeError(""Input must be a list."")
+
+    for number in numbers:
+        if type(number) not in (int, float):
+            raise TypeError(""All elements must be integers or floats."")
+        if isinstance(number, float) and not isfinite(number):
+            raise ValueError(""All numbers must be finite."")
+
+    distinct = set(numbers)
+
+    if len(distinct) < 2:
+        raise ValueError(""At least two distinct numbers are required."")
+
+    distinct.remove(max(distinct))
+    return max(distinct)","2026-12-04"
+"P049","B","Gemini","Unknown","```python
+import math
+from typing import Iterable, Union
+
+Number = Union[int, float]
+
+def second_largest_distinct(items: Iterable) -> Number:
+    if isinstance(items, (str, bytes)) or not isinstance(items, Iterable):
+        raise TypeError(""Input must be an iterable collection of numbers."")
+
+    largest = float(""-inf"")
+    second_largest = float(""-inf"")
+
+    for item in items:
+        if isinstance(item, bool) or not isinstance(item, (int, float)) or math.isnan(item):
+            raise ValueError(f""Invalid element encountered: {item!r}"")
+
+        if item > largest:
+            second_largest = largest
+            largest = item
+        elif largest > item > second_largest:
+            second_largest = item
+
+    if second_largest == float(""-inf""):
+        raise ValueError(""List must contain at least two distinct numbers."")
+
+    return second_largest
+
+# Example usage:
+print(second_largest_distinct([10, 20, 4, 45, 45, 99]))  # Output: 45
+```","2026-12-04"
+"P050","A","ChatGPT","GPT-6.2","Supervised learning uses labeled training data containing inputs and their corresponding target outputs. The model learns to predict outputs for new inputs. Examples include predicting house prices and classifying emails as spam or not spam.
+
+Unsupervised learning uses data without predefined target labels. The model discovers underlying patterns, relationships, or groups within the data. Examples include grouping customers according to purchasing behavior and reducing the dimensionality of a dataset using principal component analysis.","2026-12-04"
+"P050","B","Gemini","Unknown","The primary difference between supervised and unsupervised learning lies in whether the training data contains labeled outputs:
+
+1. **Supervised Learning:**
+   - **Concept:** The algorithm is trained on a labeled dataset, meaning every input example is paired with a known target output (ground truth). The model learns a mapping function from inputs to outputs so it can predict labels for unseen data.
+   - **Examples:**
+     - *Classification (discrete labels):* Spam email detection (classifying emails as ""spam"" or ""not spam"") or medical image diagnosis.
+     - *Regression (continuous values):* Predicting house prices based on square footage, location, and number of bedrooms.
+
+2. **Unsupervised Learning:**
+   - **Concept:** The algorithm is given unlabeled data with no predefined target answers. The model explores the data independently to discover hidden structures, patterns, or natural groupings.
+   - **Examples:**
+     - *Clustering:* Customer segmentation in marketing, grouping shoppers with similar purchasing behaviors together.
+     - *Dimensionality Reduction / Anomaly Detection:* Compressing high-dimensional datasets using Principal Component Analysis (PCA) or identifying unusual credit card transactions.","2026-12-04"
