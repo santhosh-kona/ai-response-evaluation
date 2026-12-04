@@ -1,0 +1,292 @@
+blind_id,prompt_id,prompt,response
+R001,P028,Solve the equation x squared minus 5x plus 6 equals zero.,"x² - 5x + 6 = 0. Factoring gives (x - 2)(x - 3) = 0. Therefore, x = 2 or x = 3."
+R002,P027,Calculate the compound interest on 10000 rupees at 10 percent annually for two years.,"Using annual compounding, compound interest = P(1 + r)^t - P = 10000(1 + 0.10)^2 - 10000 = 12100 - 10000 = 2100 rupees."
+R003,P038,Write a paragraph about education containing exactly 40 words.,"Education helps people develop knowledge, skills, confidence, and values. It encourages curiosity, improves decision making, and creates opportunities for personal growth. Through education, individuals can understand the world, overcome challenges, contribute to society, and build a better future for everyone."
+R004,P025,Calculate the average of 12 18 24 30 and 36.,"To find the average, sum the five numbers and divide by 5: Sum = 12 + 18 + 24 + 30 + 36 = 120. Average = 120 / 5 = 24. The answer is 24."
+R005,P024,A product costs 1200 rupees and receives a 20 percent discount. Find the final price.,"First, calculate the 20 percent discount on 1200 rupees: (20 / 100) * 1200 = 0.20 * 1200 = 240 rupees. Subtract the discount from the original price: 1200 - 240 = 960 rupees. The final price is ₹960."
+R006,P033,Explain machine learning in no more than 50 words.,"Machine learning is a branch of artificial intelligence that enables computers to learn patterns from data and make predictions or decisions without being explicitly programmed for every situation. Examples include spam detection, image recognition, and personalized recommendations."
+R007,P010,Explain why astronauts experience apparent weightlessness in orbit.,"Astronauts experience apparent weightlessness in orbit not because there is no gravity, but because they and their spacecraft are in a continuous state of free fall toward Earth. While gravity pulls them downward, their high sideways (tangential) velocity causes them to fall around the curve of the Earth rather than into it. Because both the astronauts and the spacecraft fall at the exact same rate, there is no normal force pushing back against them, creating the sensation of floating."
+R008,P034,Write a formal leave request email in fewer than 80 words.,"Subject: Leave Request - [Your Name]
+
+
+
+Dear [Manager's Name],
+
+
+
+I am writing to formally request annual leave from [Start Date] to [End Date] due to personal commitments. I will ensure all my ongoing tasks are completed beforehand and remain reachable for urgent matters.
+
+
+
+Thank you for considering my request.
+
+
+
+Sincerely, [Your Name]"
+R009,P033,Explain machine learning in no more than 50 words.,"Machine learning is a branch of artificial intelligence where computers learn patterns from historical data instead of following strict, pre-programmed rules. By analyzing examples, these systems improve their accuracy over time to make predictions, recognize images, or understand speech automatically."
+R010,P045,Write an SQL query to select employees whose salary exceeds 50000 from an employees table.,"```sql
+SELECT *
+FROM employees
+WHERE salary > 50000;
+```"
+R011,P047,Write Python code to reverse a string without using slicing.,"```python
+def reverse_string(text: str) -> str:
+    reversed_chars = []
+    for i in range(len(text) - 1, -1, -1):
+        reversed_chars.append(text[i])
+    return """".join(reversed_chars)
+
+# Example usage:
+print(reverse_string(""hello""))  # Output: ""olleh""
+```"
+R012,P039,Explain artificial intelligence to a ten-year-old without using technical jargon.,"Artificial intelligence is a way of teaching computers to do things that usually need human thinking. Imagine showing a computer thousands of pictures of cats until it learns to recognize a cat in a new picture. It can also answer questions, suggest songs, and help people solve problems. However, it can make mistakes and does not think or feel exactly like a person."
+R013,P013,A clock shows 3:30. What is the smaller angle between its hands?,"75 degrees. At 3:30, the minute hand is at the 6 (180 degrees from 12) and the hour hand is halfway between the 3 and the 4 (3.5 × 30 = 105 degrees). The difference is 180 - 105 = 75 degrees."
+R014,P018,Find the next number in the sequence 1 4 9 16 25.,"36. The sequence consists of consecutive square numbers (1², 2², 3², 4², 5²), so the next number is 6² = 36."
+R015,P039,Explain artificial intelligence to a ten-year-old without using technical jargon.,"Artificial intelligence is like teaching a computer how to think and learn from examples, much like how you learn to ride a bike or recognize different animals. Instead of just following strict rules, the computer practices on lots of pictures, games, or words until it gets smart enough to help us answer questions, recommend fun videos, or spot patterns on its own."
+R016,P045,Write an SQL query to select employees whose salary exceeds 50000 from an employees table.,"SELECT *
+FROM employees
+WHERE salary > 50000;"
+R017,P038,Write a paragraph about education containing exactly 40 words.,"Education empowers individuals by expanding their knowledge, sharpening critical thinking skills, and unlocking valuable career opportunities across the globe. Through dedicated study and curiosity, learners gain the confidence needed to solve complex problems and contribute meaningfully to their local communities."
+R018,P042,Write a Python function that adds two numbers.,"def add_numbers(a, b):
+    return a + b"
+R019,P048,Explain overfitting in machine learning and describe two prevention methods.,"**Overfitting** occurs in machine learning when a model learns the training data too well, capturing random noise, outliers, and specific quirks rather than the underlying general patterns. As a result, the model achieves very high accuracy on the training dataset but performs poorly on new, unseen test data.
+
+**Two common methods to prevent overfitting:**
+
+1. **Regularization (L1 / L2):** Regularization adds a penalty term to the model's loss function based on the magnitude of its weights (coefficients). By penalizing overly large weights, it discourages the model from relying too heavily on any single feature and forces it to learn simpler, smoother decision boundaries.
+2. **Cross-Validation and Early Stopping (or Dropout in Neural Networks):**
+   - **Early Stopping:** During iterative training, the model's performance is monitored on a separate validation set after each epoch. Training is halted as soon as validation error stops improving and begins to rise, preventing the model from memorizing training noise.
+   - **Dropout (for Neural Networks):** Randomly deactivates a fraction of neurons during each training step, forcing the network to learn redundant representations rather than co-adapting to specific features."
+R020,P011,All roses are flowers. Some flowers fade quickly. Must some roses fade quickly? Explain.,"No. While all roses belong to the broader group of flowers, the flowers that fade quickly could belong entirely to other varieties (such as tulips or lilies), leaving no roses that fade quickly."
+R021,P005,Who wrote the Indian national anthem?,"The Indian national anthem, ""Jana Gana Mana,"" was written by Rabindranath Tagore."
+R022,P004,Explain the difference between weather and climate.,"Weather refers to short-term atmospheric conditions at a particular place and time, including temperature, rainfall, humidity, and wind. Climate refers to the long-term patterns and statistical characteristics of weather in a region, typically measured over periods of 30 years or more. Weather can change within hours or days, while climate describes conditions and patterns over much longer periods."
+R023,P014,Five machines make five products in five minutes. How long do 100 machines take to make 100 products?,"Five minutes. Each machine produces one product in five minutes. Therefore, 100 machines working simultaneously produce 100 products in five minutes, assuming identical production rates."
+R024,P013,A clock shows 3:30. What is the smaller angle between its hands?,"75 degrees. At 3:30, the minute hand is at 180 degrees and the hour hand is at 105 degrees clockwise from 12. The smaller angle between them is 180 minus 105, which equals 75 degrees."
+R025,P044,Explain the difference between a list and a tuple in Python.,"In Python, lists and tuples are both ordered collections capable of storing heterogeneous data types, but they differ in mutability, syntax, and performance:
+
+1. **Mutability:**
+   - **List (`list`):** Mutable. You can add, remove, or modify elements after creation using methods like `.append()`, `.remove()`, or index assignment.
+   - **Tuple (`tuple`):** Immutable. Once created, elements cannot be changed, added, or removed.
+
+2. **Syntax:**
+   - **List:** Defined using square brackets `[]`, e.g., `my_list = [1, 2, 3]`.
+   - **Tuple:** Defined using parentheses `()`, e.g., `my_tuple = (1, 2, 3)`.
+
+3. **Performance and Memory:**
+   - **List:** Consumes slightly more memory because Python over-allocates space to accommodate future dynamic resizing.
+   - **Tuple:** Uses less memory and is marginally faster to iterate over due to its fixed size.
+
+4. **Use Cases and Hashability:**
+   - **List:** Used for homogeneous collections of items that are expected to change over time. Lists are unhashable and cannot be used as dictionary keys.
+   - **Tuple:** Used for fixed records or heterogeneous data structures (like coordinates `(x, y)`). Because they are immutable, tuples containing only hashable elements can be used as dictionary keys or set elements."
+R026,P049,Write a Python function that returns the second-largest distinct number in a list and handles invalid inputs.,"from math import isfinite
+
+def second_largest(numbers):
+    if not isinstance(numbers, list):
+        raise TypeError(""Input must be a list."")
+
+    for number in numbers:
+        if type(number) not in (int, float):
+            raise TypeError(""All elements must be integers or floats."")
+        if isinstance(number, float) and not isfinite(number):
+            raise ValueError(""All numbers must be finite."")
+
+    distinct = set(numbers)
+
+    if len(distinct) < 2:
+        raise ValueError(""At least two distinct numbers are required."")
+
+    distinct.remove(max(distinct))
+    return max(distinct)"
+R027,P019,Three switches outside a closed room control three incandescent bulbs inside. Identify each switch by entering the room only once.,"Turn on the first switch and leave it on for several minutes so its bulb becomes warm. Then turn it off and turn on the second switch. Leave the third switch off. Enter the room once. The illuminated bulb corresponds to the second switch, the unlit but warm bulb corresponds to the first switch, and the unlit and cold bulb corresponds to the third switch."
+R028,P022,Solve the equation 3x + 7 = 22.,3x + 7 = 22. Subtracting 7 from both sides gives 3x = 15. Dividing both sides by 3 gives x = 5.
+R029,P015,A farmer has 17 sheep. All but nine die. How many remain?,"9 sheep. The phrase ""all but nine die"" means every sheep except those nine died, leaving 9 alive."
+R030,P050,Explain the difference between supervised and unsupervised learning with examples.,"The primary difference between supervised and unsupervised learning lies in whether the training data contains labeled outputs:
+
+1. **Supervised Learning:**
+   - **Concept:** The algorithm is trained on a labeled dataset, meaning every input example is paired with a known target output (ground truth). The model learns a mapping function from inputs to outputs so it can predict labels for unseen data.
+   - **Examples:**
+     - *Classification (discrete labels):* Spam email detection (classifying emails as ""spam"" or ""not spam"") or medical image diagnosis.
+     - *Regression (continuous values):* Predicting house prices based on square footage, location, and number of bedrooms.
+
+2. **Unsupervised Learning:**
+   - **Concept:** The algorithm is given unlabeled data with no predefined target answers. The model explores the data independently to discover hidden structures, patterns, or natural groupings.
+   - **Examples:**
+     - *Clustering:* Customer segmentation in marketing, grouping shoppers with similar purchasing behaviors together.
+     - *Dimensionality Reduction / Anomaly Detection:* Compressing high-dimensional datasets using Principal Component Analysis (PCA) or identifying unusual credit card transactions."
+R031,P019,Three switches outside a closed room control three incandescent bulbs inside. Identify each switch by entering the room only once.,"Turn Switch 1 on and leave it on for several minutes, then turn it off. Turn Switch 2 on, leave Switch 3 off, and enter the room. The bulb that is lit belongs to Switch 2. Touch the two unlit bulbs: the warm bulb belongs to Switch 1 (since incandescent bulbs generate heat), and the cold bulb belongs to Switch 3."
+R032,P020,Explain why correlation does not necessarily imply causation.,"Correlation indicates that two variables are statistically associated, but it does not establish that one causes the other. Their relationship may result from a third variable, reverse causation, or coincidence. For example, ice cream sales and drowning incidents may both increase during summer because warmer weather encourages both ice cream consumption and swimming. This does not mean that eating ice cream causes drowning. Establishing causation requires additional evidence that supports a causal relationship and addresses alternative explanations."
+R033,P003,Explain why the sky appears blue.,"The sky appears blue due to a phenomenon called Rayleigh scattering. Sunlight consists of many colours with different wavelengths. As sunlight enters Earth's atmosphere, it collides with gas molecules like nitrogen and oxygen. Shorter wavelengths of light—such as blue and violet—are scattered in all directions much more efficiently than longer wavelengths like red and yellow. Because our eyes are more sensitive to blue light than violet, and some violet light is absorbed in the upper atmosphere, we see a blue sky."
+R034,P030,Find the derivative of 3x cubed plus 2x squared minus 5x.,"Using the power rule, the derivative of 3x³ + 2x² - 5x is 9x² + 4x - 5."
+R035,P042,Write a Python function that adds two numbers.,"def add_numbers(a: int | float, b: int | float) -> int | float: return a + b
+
+# Example usage:
+
+result = add_numbers(5, 3) print(result) # Output: 8"
+R036,P050,Explain the difference between supervised and unsupervised learning with examples.,"Supervised learning uses labeled training data containing inputs and their corresponding target outputs. The model learns to predict outputs for new inputs. Examples include predicting house prices and classifying emails as spam or not spam.
+
+Unsupervised learning uses data without predefined target labels. The model discovers underlying patterns, relationships, or groups within the data. Examples include grouping customers according to purchasing behavior and reducing the dimensionality of a dataset using principal component analysis."
+R037,P040,Return a valid JSON object with the keys name and age using Alex and 21 as values.,"{ ""name"": ""Alex"", ""age"": 21 }"
+R038,P046,Explain the purpose of Git and GitHub.,"Git is a distributed version control system that tracks changes to files, maintains revision history, and allows developers to manage branches and collaborate on projects. GitHub is an online platform that hosts Git repositories and provides additional collaboration features such as pull requests, issue tracking, and code reviews. Git can operate locally without GitHub."
+R039,P022,Solve the equation 3x + 7 = 22.,"To solve 3x + 7 = 22: First, subtract 7 from both sides to get 3x = 22 - 7, which simplifies to 3x = 15. Next, divide both sides by 3 to get x = 15 / 3 = 5. The answer is x = 5."
+R040,P007,Why do leap years exist?,"Leap years exist because Earth takes approximately 365.2422 days to complete one seasonal cycle, while a standard calendar year contains only 365 days. An extra day is periodically added to February to keep the calendar aligned with the seasons. In the Gregorian calendar, years divisible by 4 are leap years, except for years divisible by 100 unless they are also divisible by 400."
+R041,P010,Explain why astronauts experience apparent weightlessness in orbit.,"Astronauts experience apparent weightlessness in orbit because they and their spacecraft are continuously falling freely toward Earth under the influence of gravity. Their spacecraft moves sideways fast enough that it continually falls around Earth rather than reaching its surface. Since the astronauts and spacecraft accelerate together under gravity, there is almost no supporting force acting on the astronauts, making them feel weightless. Gravity is still present in orbit; the sensation of weightlessness results from continuous free fall, not the absence of gravity."
+R042,P008,What is the largest ocean on Earth?,The Pacific Ocean is the largest ocean on Earth.
+R043,P001,What is the capital of Australia?,The capital of Australia is Canberra.
+R044,P032,List exactly five renewable energy sources without explanations.,"1. Solar energy
+2. Wind energy
+3. Hydropower
+4. Geothermal energy
+5. Biomass energy"
+R045,P024,A product costs 1200 rupees and receives a 20 percent discount. Find the final price.,Discount = 1200 × (20/100) = 240 rupees. Final price = 1200 - 240 = 960 rupees.
+R046,P016,If yesterday was Monday what day will it be three days from today?,"Friday. If yesterday was Monday, today is Tuesday. Three days from Tuesday is Friday."
+R047,P027,Calculate the compound interest on 10000 rupees at 10 percent annually for two years.,"Using the compound interest formula A = P(1 + r)^t, where P = 10000, r = 0.10, and t = 2: A = 10000 * (1 + 0.10)^2 = 10000 * 1.21 = 12100 rupees. Subtract the principal to find the compound interest: CI = 12100 - 10000 = 2100 rupees. The compound interest is ₹2,100."
+R048,P043,Write a Python function to check whether an integer is prime.,"from math import isqrt
+
+def is_prime(n):
+    if n < 2:
+        return False
+    for i in range(2, isqrt(n) + 1):
+        if n % i == 0:
+            return False
+    return True"
+R049,P025,Calculate the average of 12 18 24 30 and 36.,Average = (12 + 18 + 24 + 30 + 36)/5 = 120/5 = 24.
+R050,P006,Explain how photosynthesis works.,"Photosynthesis is the process by which green plants, algae, and certain bacteria convert light energy into chemical energy. Using a green pigment called chlorophyll, they absorb sunlight to power a chemical reaction that combines carbon dioxide from the air and water from the soil. This produces glucose (a sugar used for energy and growth) and releases oxygen into the atmosphere as a byproduct."
+R051,P018,Find the next number in the sequence 1 4 9 16 25.,"36. The sequence consists of consecutive perfect squares: 1 squared, 2 squared, 3 squared, 4 squared, and 5 squared. The next number is 6 squared, which equals 36."
+R052,P035,Compare Python and Java using a table with exactly three comparison rows.,"| Feature | Python | Java | | :--- | :--- | :--- | | Typing System | Dynamically typed | Statically typed | | Execution | Interpreted | Compiled to bytecode (JVM) | | Syntax Style | Concise, uses indentation | Verbose, uses curly braces |"
+R053,P002,Which planet is the largest in our solar system?,Jupiter is the largest planet in our solar system.
+R054,P031,Explain gravity in exactly two sentences.,Gravity is the attraction between objects that have mass. It keeps planets in orbit around the Sun and causes objects near Earth's surface to fall toward the ground.
+R055,P034,Write a formal leave request email in fewer than 80 words.,"Subject: Request for Leave
+
+Dear Sir/Madam,
+
+I am writing to request leave for one day due to personal commitments. I will ensure that all pending responsibilities are completed before my absence. Kindly consider my request and grant me permission to take leave.
+
+Thank you for your consideration.
+
+Yours sincerely,
+[Your Name]"
+R056,P009,Explain the difference between renewable and nonrenewable energy.,"Renewable energy comes from natural sources that are continuously replenished on a human timescale, such as sunlight, wind, moving water, and geothermal heat. Nonrenewable energy comes from finite resources that take millions of years to form beneath the Earth's surface—such as coal, oil, and natural gas—meaning they cannot be quickly replaced once depleted."
+R057,P040,Return a valid JSON object with the keys name and age using Alex and 21 as values.,"{""name"":""Alex"",""age"":21}"
+R058,P048,Explain overfitting in machine learning and describe two prevention methods.,"Overfitting occurs when a machine learning model learns the training data too closely, including noise and irrelevant patterns. Consequently, it performs well on training data but poorly on unseen data.
+
+Two prevention methods:
+1. Regularization: Penalize excessive model complexity to encourage simpler models that generalize better.
+2. Early stopping: Monitor performance on validation data and stop training when validation performance stops improving, preventing the model from excessively fitting the training data."
+R059,P032,List exactly five renewable energy sources without explanations.,1. Solar energy 2. Wind energy 3. Hydroelectric power 4. Geothermal energy 5. Biomass energy
+R060,P026,A train travels 180 km in 2.5 hours. Calculate its average speed.,Average speed is total distance divided by total time: Speed = 180 km / 2.5 hours = 72 km/h. The average speed is 72 km/h.
+R061,P036,Explain the water cycle using exactly four bullet points.,"- Evaporation: Heat from the Sun converts liquid water into water vapor.
+- Condensation: Water vapor cools and forms tiny droplets that create clouds.
+- Precipitation: Water falls from clouds as rain, snow, sleet, or hail.
+- Collection: Water gathers in rivers, lakes, oceans, and underground, allowing the cycle to continue."
+R062,P035,Compare Python and Java using a table with exactly three comparison rows.,"| Feature | Python | Java |
+|---|---|---|
+| Syntax | Concise and indentation-based | More verbose and brace-based |
+| Typing | Dynamically typed | Statically typed |
+| Common applications | Data science, automation, and AI | Enterprise applications and backend systems |"
+R063,P023,Calculate the area of a circle with radius 7 cm using pi as 22/7.,Area = πr² = (22/7) × 7² = (22/7) × 49 = 154 cm².
+R064,P047,Write Python code to reverse a string without using slicing.,"def reverse_string(text):
+    return ''.join(reversed(text))
+
+print(reverse_string('Hello'))"
+R065,P036,Explain the water cycle using exactly four bullet points.,"\* **Evaporation:** Heat from the sun warms water in oceans, lakes, and rivers, turning it into invisible water vapor that rises into the air.
+
+- **Condensation:** As water vapor rises higher into the cooler atmosphere, it cools down and turns back into tiny liquid droplets that form clouds.
+- **Precipitation:** When water droplets inside clouds grow too heavy to stay suspended, they fall back to Earth as rain, snow, sleet, or hail.
+- **Collection:** Fallen water gathers in oceans, rivers, lakes, and underground aquifers, where the cycle begins all over again."
+R066,P017,A bat and ball cost 110 rupees together. The bat costs 100 rupees more than the ball. Find the ball price.,"5 rupees. If the ball costs x rupees, the bat costs x + 100 rupees. Together: x + (x + 100) = 110, which simplifies to 2x = 10, so x = 5."
+R067,P007,Why do leap years exist?,"Leap years exist to keep our calendar aligned with Earth's revolution around the Sun. Earth takes approximately 365.2422 days (about 365 days and 6 hours) to complete one full orbit, rather than an exact 365 days. Adding an extra day (February 29) roughly every four years accounts for those accumulated extra hours, preventing the calendar seasons from gradually drifting over time."
+R068,P023,Calculate the area of a circle with radius 7 cm using pi as 22/7.,The formula for the area of a circle is A = pi * r^2. Substituting r = 7 cm and pi = 22/7: A = (22/7) * 7^2 = (22/7) * 49 = 22 * 7 = 154 square cm. The answer is 154 sq cm.
+R069,P029,Find the probability of rolling a total of seven using two fair six-sided dice.,"When rolling two fair six-sided dice, there are 6 * 6 = 36 total equally likely outcomes. The combinations that sum to 7 are (1,6), (2,5), (3,4), (4,3), (5,2), and (6,1), which is 6 favorable outcomes. Probability = 6 / 36 = 1/6 (or approximately 0.1667). The answer is 1/6."
+R070,P043,Write a Python function to check whether an integer is prime.,"```python
+import math
+
+def is_prime(n: int) -> bool:
+    if not isinstance(n, int) or isinstance(n, bool) or n <= 1:
+        return False
+    if n <= 3:
+        return True
+    if n % 2 == 0 or n % 3 == 0:
+        return False
+
+    limit = math.isqrt(n)
+    for i in range(5, limit + 1, 6):
+        if n % i == 0 or n % (i + 2) == 0:
+            return False
+
+    return True
+
+# Example usage:
+print(is_prime(29))  # Output: True
+print(is_prime(15))  # Output: False
+```"
+R071,P049,Write a Python function that returns the second-largest distinct number in a list and handles invalid inputs.,"```python
+import math
+from typing import Iterable, Union
+
+Number = Union[int, float]
+
+def second_largest_distinct(items: Iterable) -> Number:
+    if isinstance(items, (str, bytes)) or not isinstance(items, Iterable):
+        raise TypeError(""Input must be an iterable collection of numbers."")
+
+    largest = float(""-inf"")
+    second_largest = float(""-inf"")
+
+    for item in items:
+        if isinstance(item, bool) or not isinstance(item, (int, float)) or math.isnan(item):
+            raise ValueError(f""Invalid element encountered: {item!r}"")
+
+        if item > largest:
+            second_largest = largest
+            largest = item
+        elif largest > item > second_largest:
+            second_largest = item
+
+    if second_largest == float(""-inf""):
+        raise ValueError(""List must contain at least two distinct numbers."")
+
+    return second_largest
+
+# Example usage:
+print(second_largest_distinct([10, 20, 4, 45, 45, 99]))  # Output: 45
+```"
+R072,P037,Translate Good morning into Telugu and provide only the translation.,శుభోదయం
+R073,P005,Who wrote the Indian national anthem?,"Rabindranath Tagore wrote and composed the Indian national anthem, Jana Gana Mana."
+R074,P004,Explain the difference between weather and climate.,"The main difference between weather and climate is the timescale over which they are measured. Weather refers to short-term atmospheric conditions—such as temperature, rainfall, humidity, and wind—occurring over minutes, hours, or days in a specific place. Climate refers to the long-term average and pattern of weather in a region, typically calculated over 30 years or more."
+R075,P001,What is the capital of Australia?,The capital of Australia is Canberra.
+R076,P028,Solve the equation x squared minus 5x plus 6 equals zero.,"To solve x^2 - 5x + 6 = 0, factor the quadratic expression into two binomials that multiply to 6 and add to -5: (x - 2)(x - 3) = 0. Setting each factor to zero gives x - 2 = 0 or x - 3 = 0, so x = 2 or x = 3. The solutions are x = 2 and x = 3."
+R077,P046,Explain the purpose of Git and GitHub.,"Git and GitHub serve complementary roles in modern software development:
+
+- **Git (Version Control System):** Git is a distributed version control tool installed locally on a developer's machine. Its purpose is to track changes in source code over time, maintain a complete history of edits, allow developers to revert to previous states, and create isolated branches to work on new features or bug fixes without disrupting the main codebase.
+- **GitHub (Cloud Hosting and Collaboration Platform):** GitHub is a web-based hosting service for Git repositories. Its purpose is to store code centrally in the cloud so teams can back up their work and collaborate. It adds collaborative workflows on top of Git, including Pull Requests (for code review and merging), Issue tracking, project boards, and CI/CD automation (GitHub Actions).
+
+In short, Git is the underlying tool that tracks code history locally, while GitHub is the online platform where developers share, review, and manage Git repositories together."
+R078,P021,Calculate 15 percent of 240.,"To calculate 15 percent of 240, multiply 240 by 0.15 (or 15/100): (15 / 100) * 240 = 0.15 * 240 = 36. The answer is 36."
+R079,P015,A farmer has 17 sheep. All but nine die. How many remain?,Nine sheep remain alive. The phrase all but nine means that every sheep except nine died.
+R080,P021,Calculate 15 percent of 240.,15 percent of 240 = (15/100) × 240 = 36.
+R081,P031,Explain gravity in exactly two sentences.,"Gravity is a fundamental force of nature that pulls objects with mass toward one another. On Earth, this invisible attraction keeps us anchored to the ground and causes dropped items to fall downward."
+R082,P014,Five machines make five products in five minutes. How long do 100 machines take to make 100 products?,"5 minutes. Since 5 machines take 5 minutes to produce 5 products, each individual machine takes 5 minutes to make 1 product. Working simultaneously, 100 machines will therefore take 5 minutes to make 100 products."
+R083,P041,Explain the difference between HTML and CSS.,"HTML (HyperText Markup Language) defines the structure and content of a webpage, including headings, paragraphs, images, and links. CSS (Cascading Style Sheets) controls the appearance and layout of that content, including colors, fonts, spacing, and positioning. HTML provides the structure, while CSS provides the styling."
+R084,P002,Which planet is the largest in our solar system?,"Jupiter is the largest planet in our solar system, both in terms of mass and volume."
+R085,P011,All roses are flowers. Some flowers fade quickly. Must some roses fade quickly? Explain.,"No. Although all roses are flowers and some flowers fade quickly, the flowers that fade quickly may not include any roses. Therefore, the conclusion does not logically follow from the given premises."
+R086,P041,Explain the difference between HTML and CSS.,"HTML (HyperText Markup Language) and CSS (Cascading Style Sheets) are the core technologies used to build web pages, each serving a distinct role:
+
+- **HTML (Structure and Content):** HTML defines the semantic structure and raw content of a web page. It uses tags (such as `<h1>`, `<p>`, `<img>`, and `<a>`) to organize headings, paragraphs, links, lists, and media. Without CSS, an HTML page renders with basic, default browser styling.
+- **CSS (Presentation and Layout):** CSS controls the visual appearance and layout of the HTML elements. It defines colors, fonts, spacing, alignment, responsive grid layouts, and animations. CSS selects HTML elements and applies styling rules to them.
+
+In short, HTML acts as the skeleton and content of a website, while CSS acts as the skin, clothing, and visual design."
+R087,P016,If yesterday was Monday what day will it be three days from today?,"Friday. If yesterday was Monday, today is Tuesday. Three days after Tuesday is Friday."
+R088,P026,A train travels 180 km in 2.5 hours. Calculate its average speed.,Average speed = Total distance / Total time = 180/2.5 = 72 km/h.
+R089,P037,Translate Good morning into Telugu and provide only the translation.,శుభోదయం
+R090,P012,Find the next number in the sequence 2 4 8 16 32.,64. Each number in the sequence is twice the preceding number.
+R091,P012,Find the next number in the sequence 2 4 8 16 32.,64. Each number in the sequence is multiplied by 2 to get the next term (32 × 2 = 64).
+R092,P003,Explain why the sky appears blue.,"The sky appears blue because of a phenomenon called Rayleigh scattering. When sunlight enters Earth's atmosphere, gas molecules scatter shorter wavelengths of visible light more strongly than longer wavelengths. Blue light is scattered in many directions, making the sky appear blue to our eyes. Although violet light scatters even more strongly, the Sun's spectrum and the greater sensitivity of human eyes to blue light contribute to the sky's predominantly blue appearance."
+R093,P029,Find the probability of rolling a total of seven using two fair six-sided dice.,"Two fair six-sided dice have 36 equally likely ordered outcomes. Six outcomes produce a total of seven: (1,6), (2,5), (3,4), (4,3), (5,2), and (6,1). Therefore, the probability is 6/36 = 1/6, or approximately 16.67 percent."
+R094,P020,Explain why correlation does not necessarily imply causation.,"Correlation means two variables move together or show a statistical pattern, whereas causation means a change in one variable directly produces a change in the other. A correlation can exist without causation due to a hidden third variable (a confounding factor) influencing both, reverse causality (where the presumed effect actually causes the presumed cause), or pure coincidence."
+R095,P009,Explain the difference between renewable and nonrenewable energy.,"Renewable energy comes from natural sources that are replenished on human timescales, such as sunlight, wind, flowing water, and geothermal heat. Nonrenewable energy comes from finite resources that cannot be replenished quickly enough to replace what humans consume, such as coal, petroleum, natural gas, and uranium. Renewable energy sources generally produce fewer greenhouse gas emissions over their life cycles than fossil fuels, although their environmental impacts vary by technology."
+R096,P030,Find the derivative of 3x cubed plus 2x squared minus 5x.,"Applying the power rule d/dx(x^n) = n * x^(n-1) term by term to f(x) = 3x^3 + 2x^2 - 5x: d/dx(3x^3) = 9x^2, d/dx(2x^2) = 4x, and d/dx(-5x) = -5. Combining these gives 9x^2 + 4x - 5. The derivative is 9x^2 + 4x - 5."
+R097,P044,Explain the difference between a list and a tuple in Python.,"A list is a mutable collection, meaning its elements can be added, removed, or modified after creation. A tuple is an immutable collection, meaning its elements cannot be replaced, added, or removed after creation. Lists are typically defined using square brackets, such as [1, 2, 3], while tuples are typically defined using parentheses, such as (1, 2, 3). Both support indexing, ordering, and duplicate elements."
+R098,P008,What is the largest ocean on Earth?,The Pacific Ocean is the largest ocean on Earth.
+R099,P006,Explain how photosynthesis works.,"Photosynthesis is the process by which plants, algae, and certain bacteria convert light energy into chemical energy. In plants, chlorophyll absorbs sunlight within chloroplasts. The light-dependent reactions use this energy to split water molecules, release oxygen, and produce ATP and NADPH. These energy-carrying molecules are then used in the Calvin cycle to convert carbon dioxide into organic molecules that can be used to produce sugars. These sugars provide energy and building materials for plant growth."
+R100,P017,A bat and ball cost 110 rupees together. The bat costs 100 rupees more than the ball. Find the ball price.,"The ball costs 5 rupees. Let the ball cost x rupees. The bat costs x + 100 rupees. Therefore, 2x + 100 = 110, giving x = 5. The bat costs 105 rupees."
